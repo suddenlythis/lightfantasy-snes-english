@@ -1,0 +1,17 @@
+Light Fantasy (Super Famicom) - English translation v1.1 - SHA-1 checksums
+
+The release download
+a5e5c2c618611253e54500d90e0eb82c40046ace  LightFantasy-EN-v1.1.zip
+
+The patch inside the zip, 149,234 bytes
+c022cd08829e82138b14f0c11e048adb969fea1d  LightFantasy-EN-v1.1.bps
+
+Your ROM before patching: Light Fantasy (Japan), No-Intro, no header, 1,048,576 bytes
+7c4be5b562695e737ea614ec375b6b3d0d5dd7b0  SHA-1
+25ecb915971a5ab74f0e872d431db5c4          MD5
+17BBF914                                  CRC32
+
+Your ROM after patching, 2,097,152 bytes
+05ab437de73af72aae32c2452d8b3d2bd003b22e  SHA-1
+569564a83916aa6ac9d966842b692d43          MD5
+3D3D2C73                                  CRC32
